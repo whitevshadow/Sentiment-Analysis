@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ide__executeCode",
+      "Bash(set PYTHONIOENCODING=utf-8)",
+      "Bash(python Tools/01_Knowledge_Based_Approach.py)",
+      "Bash(python Tools/02_VADER_in_Detail.py)",
+      "Bash(python Tools/03_TextBlob_in_Detail.py)",
+      "Bash(python Tools/04_VADER_NaiveBayes_LSTM.py)",
+      "Bash(export PYTHONIOENCODING=utf-8)",
+      "Bash(python Tools/05_SentenceBERT.py)",
+      "Bash(python Tools/06_LLM_Sentiment_Analysis.py)",
+      "Bash(python Tools/07_Case_Study.py)",
+      "Bash(pip install *)"
+    ]
+  }
+}
