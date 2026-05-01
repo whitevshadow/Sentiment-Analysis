@@ -6,8 +6,8 @@ ENV PYTHONUNBUFFERED=1
 WORKDIR /app
 
 # Install only the packages needed by the Flask frontend.
-RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir "flask>=3.0" "vaderSentiment>=3.3.2" "textblob>=0.17.1" "gunicorn>=21.2.0"
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . /app
 
